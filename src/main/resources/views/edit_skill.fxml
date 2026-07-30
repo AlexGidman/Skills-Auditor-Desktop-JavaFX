@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.EditSkillController"
+            styleClass="Window">
+    <top>
+        <HBox styleClass="WindowTop">
+            <Label styleClass="Heading1" text="Edit Skills"/>
+        </HBox>
+    </top>
+    <left>
+        <fx:include source="nav_bar.fxml"/>
+    </left>
+    <center>
+        <VBox styleClass="WindowCentre">
+            <GridPane>
+                <Label text="Skill description:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                <TextField fx:id="skillDescription" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+                <Label text="Skill category:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                <ChoiceBox fx:id="categoryList" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+            </GridPane>
+            <HBox styleClass="FormButtonGroup">
+                <Button
+                    text="Save Changes"
+                    accessibleText="Save changes to skill"
+                    onAction="#handleSubmitEditSkill"
+                />
+                <Button
+                    text="Back"
+                    accessibleText="Go back to view skills"
+                    onAction="#handleBack"
+                />
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.HomeLoginController"
+            styleClass="Window">
+    <top>
+        <HBox styleClass="WindowTop">
+            <Label styleClass="Heading1" text="Main Menu"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox styleClass="WindowCentre">
+            <GridPane>
+                <Label text="Username / Email" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                <TextField fx:id="userName" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+                <Label text="Password" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                <PasswordField fx:id="userPassword" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+            </GridPane>
+            <Button
+                text="Login"
+                accessibleText="Login Button"
+                onAction="#handleLogin"
+            />
+        </VBox>
+    </center>
+
+</BorderPane>

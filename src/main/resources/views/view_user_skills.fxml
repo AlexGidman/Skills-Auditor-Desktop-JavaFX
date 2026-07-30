@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Text?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.ViewUserSkillsController"
+            styleClass="Window"
+>
+    <top>
+        <HBox styleClass="WindowTop">
+            <Label styleClass="Heading1" text="View User Skills"/>
+        </HBox>
+    </top>
+    <left>
+        <fx:include source="nav_bar.fxml"/>
+    </left>
+    <center>
+        <VBox styleClass="WindowCentre">
+            <GridPane>
+                <ScrollPane
+                    styleClass="DataList200"
+                    GridPane.columnIndex="0"
+                    GridPane.rowIndex="0"
+                    GridPane.columnSpan="2"
+                >
+                    <content>
+                        <ListView
+                            fx:id="userSkillsList"
+                            onMouseClicked="#updateFieldValues"
+                            onKeyPressed="#updateFieldValues"
+                        />
+                    </content>
+                </ScrollPane>
+                <Label text="Skill Level:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                <Text fx:id="userSkillLevel" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+                <Label text="Notes:" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+                <Text wrappingWidth="360" styleClass="SkillNotes" fx:id="skillNotes" GridPane.columnIndex="1"
+                      GridPane.rowIndex="2"/>
+                <Label text="Expiry Date:" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+                <Text fx:id="skillExpiryDate" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+            </GridPane>
+            <HBox styleClass="FormButtonGroup">
+                <Button
+                    text="Delete"
+                    accessibleText="Delete Skill"
+                    onAction="#handleSubmitDeleteSkill"
+                    fx:id="deleteButton"
+                />
+                <Button
+                    text="Edit"
+                    accessibleText="Edit Skill"
+                    onAction="#handleSubmitEditSkill"
+                    fx:id="editButton"
+                />
+                <Button
+                    text="Add Skill"
+                    accessibleText="Add Skill"
+                    onAction="#handleSubmitAddSkill"
+                />
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>
+

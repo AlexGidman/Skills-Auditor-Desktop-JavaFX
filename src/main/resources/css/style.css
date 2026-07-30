@@ -1,0 +1,126 @@
+/**Native Tags**/
+BorderPane {
+    -fx-padding: 20 20 20 20;
+    -fx-background-color: #ffffff;
+    -fx-font-family: "PT Sans";
+}
+
+GridPane {
+    -fx-alignment: center;
+    -fx-hgap: 10px;
+    -fx-vgap: 10px;
+}
+
+ChoiceBox, TextField, TextArea {
+    -fx-min-width: 200;
+}
+
+Button {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #2facd6;
+    -fx-border-radius: 2px;
+    -fx-text-fill: #2facd6;
+    -fx-padding: 5 10 5 10;
+    -fx-min-width: 100;
+}
+
+Button:hover {
+    -fx-background-color: #f2fcff;
+}
+
+Label {
+    -fx-text-fill: #2facd6;
+}
+
+Line {
+    -fx-opacity: 0.1;
+}
+
+/**Layout Classes**/
+.Window {
+    -fx-pref-width: 800;
+    -fx-pref-height: 600;
+}
+
+.WindowTop, .WindowCentre, .MenuBar {
+    -fx-alignment: center;
+    -fx-padding: 10 10 10 10;
+    -fx-spacing: 30;
+    -fx-background-color: #efefef;
+    -fx-border-color: #ffffff;
+    -fx-border-radius: 2px;
+}
+
+.MenuBar {
+    -fx-alignment: top-center;
+    -fx-padding: 20 0 20 0;
+    -fx-spacing: 10;
+    -fx-pref-width: 120;
+}
+
+.MenuBar > HyperLink, Hyperlink:visited {
+    -fx-text-fill: #2facd6;
+}
+
+.MenuBar > Hyperlink:focused, Hyperlink:pressed, Hyperlink:hover {
+    -fx-text-fill: #18647a;
+    -fx-scale-x: 110%;
+}
+
+/**Text**/
+.Heading1 {
+    -fx-font-size: 20;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+}
+
+.Heading2 {
+    -fx-font-size: 16;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+}
+
+
+/**Other**/
+.DataList200, .DataList100 {
+    -fx-fit-to-width: true;
+    -fx-pref-width: 400;
+}
+
+.DataList100 {
+    -fx-max-height: 100;
+}
+
+.DataList200 {
+    -fx-max-height: 200;
+}
+
+.FormButtonGroup {
+    -fx-spacing: 20;
+    -fx-alignment: center;
+}
+
+.LoggedInUserLabel {
+    -fx-fit-to-width: true;
+    -fx-text-fill: green;
+    -fx-font-style: italic;
+    -fx-font-size: smaller;
+}
+
+.WelcomeMessage {
+    -fx-padding: 20;
+    -fx-font-size: 16;
+    -fx-text-fill: #777777;
+    -fx-wrap-text: true;
+    -fx-text-alignment: center;
+}
+
+.SkillNotes {
+    -fx-wrap-text: true;
+}
+
+.FilterDropdown {
+    -fx-min-width: 120;
+    -fx-max-width: 120;
+    -fx-text-overrun: ellipsis;
+}

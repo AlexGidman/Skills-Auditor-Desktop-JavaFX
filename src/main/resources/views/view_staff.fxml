@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.ViewStaffController"
+            styleClass="Window">
+    <top>
+        <HBox styleClass="WindowTop">
+            <Label styleClass="Heading1" text="View Staff"/>
+        </HBox>
+    </top>
+    <left>
+        <fx:include source="nav_bar.fxml"/>
+    </left>
+    <center>
+        <VBox styleClass="WindowCentre">
+            <GridPane>
+                <Label text="Filter by Role:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                <Label text="Filter by Skill:" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+                <Label text="Filter by Skill Level:" GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+                <ChoiceBox fx:id="filterByRole" styleClass="FilterDropdown" GridPane.columnIndex="0"
+                           GridPane.rowIndex="1"/>
+                <ChoiceBox fx:id="filterBySkill" styleClass="FilterDropdown" GridPane.columnIndex="1"
+                           GridPane.rowIndex="1"/>
+                <ChoiceBox fx:id="filterBySkillLevel" styleClass="FilterDropdown" GridPane.columnIndex="2"
+                           GridPane.rowIndex="1"/>
+                <Button text="Clear filters" onAction="#clearFilters" GridPane.columnIndex="3"
+                        GridPane.rowIndex="0"/>
+                <Button text="Apply filters" onAction="#handleApplyFilters" GridPane.columnIndex="3"
+                        GridPane.rowIndex="1"/>
+            </GridPane>
+            <GridPane fx:id="viewStaffGridPane">
+                <Label text="Direct Reports" styleClass="Heading2" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                <ScrollPane
+                    styleClass="DataList100"
+                    GridPane.columnIndex="0"
+                    GridPane.rowIndex="1"
+                    GridPane.columnSpan="4"
+                >
+                    <content>
+                        <ListView
+                            fx:id="directReportList"
+                            onMouseClicked="#updateFieldValues"
+                            onKeyPressed="#updateFieldValues"
+                        />
+                    </content>
+                </ScrollPane>
+                <Label text="First Name:" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+                <Text fx:id="directReportFirstName" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+                <Label text="Last Name:" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+                <Text fx:id="directReportLastName" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+                <Label text="Username / Email:" GridPane.columnIndex="0" GridPane.rowIndex="4"/>
+                <Text fx:id="directReportEmail" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+                <Label text="Job Role:" GridPane.columnIndex="2" GridPane.rowIndex="2"/>
+                <Text fx:id="directReportJobRole" GridPane.columnIndex="3" GridPane.rowIndex="2"/>
+                <Label text="System Role:" GridPane.columnIndex="2" GridPane.rowIndex="3"/>
+                <Text fx:id="directReportSystemRole" GridPane.columnIndex="3" GridPane.rowIndex="3"/>
+                <Label text="Staff Skills:" GridPane.columnIndex="0" GridPane.rowIndex="5"/>
+                <ScrollPane
+                    styleClass="DataList100"
+                    GridPane.columnIndex="0"
+                    GridPane.rowIndex="6"
+                    GridPane.columnSpan="4"
+                >
+                    <content>
+                        <ListView
+                            fx:id="directReportSkillList"
+                            onMouseClicked="#updateSkillFieldValues"
+                            onKeyPressed="#updateSkillFieldValues"
+                        />
+                    </content>
+                </ScrollPane>
+                <Label text="Level:" GridPane.columnIndex="0" GridPane.rowIndex="7"/>
+                <Text fx:id="directReportSkillLevel" GridPane.columnIndex="1" GridPane.rowIndex="7"/>
+                <Label text="Expiry Date:" GridPane.columnIndex="2" GridPane.rowIndex="7"/>
+                <Text fx:id="directReportSkillExpiryDate" GridPane.columnIndex="3" GridPane.rowIndex="7"/>
+            </GridPane>
+            <HBox styleClass="FormButtonGroup">
+                <Button text="Add New Staff Skill" onAction="#handleAddUserSkill"/>
+                <Button text="Edit Selected Skill" onAction="#handleEditUserSkill"/>
+                <Button text="Edit User" onAction="#handleEditUser"/>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>
+

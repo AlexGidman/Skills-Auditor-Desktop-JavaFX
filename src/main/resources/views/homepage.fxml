@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.MainController"
+            styleClass="Window">
+    <top>
+        <HBox styleClass="WindowTop">
+            <Label styleClass="Heading1" text="Welcome to Skills Auditor!"/>
+        </HBox>
+    </top>
+    <left>
+        <fx:include source="nav_bar.fxml"/>
+    </left>
+    <center>
+        <VBox styleClass="WindowCentre">
+            <Label styleClass="WelcomeMessage">
+                Click on the left-hand navigation options to view details,
+                add skills, and optimise your team.
+            </Label>
+        </VBox>
+    </center>
+</BorderPane>

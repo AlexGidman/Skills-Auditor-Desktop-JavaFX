@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Line?>
+<VBox xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controllers.NavBarController"
+      fx:id="navBar"
+      styleClass="MenuBar"
+>
+    <Label text="Logged in as:"/>
+    <Label fx:id="loggedInUserLabel" styleClass="LoggedInUserLabel"/>
+    <Hyperlink
+        text="Logout"
+        onAction="#handleLogout"
+        accessibleText="Logout"
+    />
+    <Line layoutX="50.0" layoutY="50.0" endX="100"/>
+    <Hyperlink
+        text="Home"
+        onAction="#handleRoute"
+        accessibleText="Home Link"
+        fx:id="homeLink"
+    />
+    <Hyperlink
+        text="My Details"
+        onAction="#handleMyDetails"
+        accessibleText="View my details"
+        fx:id="myDetailsLink"
+        visible="false"
+        managed="false"
+    />
+    <Hyperlink
+        text="My Skills"
+        onAction="#handleRoute"
+        accessibleText="View my skills"
+        fx:id="mySkillsLink"
+        visible="false"
+        managed="false"
+    />
+    <Hyperlink
+        text="View/Edit Staff"
+        onAction="#handleRoute"
+        accessibleText="View or edit staff"
+        fx:id="viewEditStaffLink"
+        visible="false"
+        managed="false"
+    />
+    <Hyperlink
+        text="Add Staff"
+        onAction="#handleRoute"
+        accessibleText="Add new staff"
+        fx:id="addStaffLink"
+        visible="false"
+        managed="false"
+    />
+    <Hyperlink
+        text="View/Edit Skills"
+        onAction="#handleRoute"
+        accessibleText="View or edit skills"
+        fx:id="viewEditSkillsLink"
+        visible="false"
+        managed="false"
+    />
+    <Hyperlink
+        text="Add Skill"
+        onAction="#handleRoute"
+        accessibleText="Add new skill"
+        fx:id="addSkillLink"
+        visible="false"
+        managed="false"
+    />
+    <Hyperlink
+        text="Quit"
+        onAction="#handleQuit"
+        accessibleText="Quit Application"
+        fx:id="quitLink"
+    />
+
+</VBox>

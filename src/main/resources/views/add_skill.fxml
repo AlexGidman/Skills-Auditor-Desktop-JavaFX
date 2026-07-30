@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.AddSkillController"
+            styleClass="Window"
+>
+    <top>
+        <HBox styleClass="WindowTop">
+            <Label styleClass="Heading1" text="Add Skill"/>
+        </HBox>
+    </top>
+    <left>
+        <fx:include source="nav_bar.fxml"/>
+    </left>
+    <center>
+        <VBox styleClass="WindowCentre">
+            <GridPane>
+                <Label text="Enter a skill description:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                <TextField fx:id="skillDescription" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+                <Label text="Select a skill category:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                <ChoiceBox fx:id="categoryList" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+            </GridPane>
+            <HBox styleClass="FormButtonGroup">
+                <Button
+                    text="Add New Category"
+                    accessibleText="Add new category"
+                    onAction="#handleSubmitAddNewCategory"
+                />
+                <Button
+                    text="Add Skill"
+                    accessibleText="Add skill"
+                    onAction="#handleSubmitAddSkill"
+                />
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>

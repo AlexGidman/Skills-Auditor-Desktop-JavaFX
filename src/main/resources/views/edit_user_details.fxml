@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.EditUserDetailsController"
+            styleClass="Window">
+    <top>
+        <HBox styleClass="WindowTop">
+            <Label styleClass="Heading1" text="Edit User Details"/>
+        </HBox>
+    </top>
+    <left>
+        <fx:include source="nav_bar.fxml"/>
+    </left>
+    <center>
+        <VBox styleClass="WindowCentre">
+            <GridPane>
+                <Label text="First Name" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                <TextField fx:id="firstName" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+                <Label text="Last Name" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                <TextField fx:id="lastName" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+                <Label text="Username / Email" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+                <TextField fx:id="username" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+                <Label text="New Password" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+                <PasswordField fx:id="password" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+                <Label text="Job Role" GridPane.columnIndex="0" GridPane.rowIndex="4"/>
+                <ChoiceBox fx:id="jobRoleList" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+                <Label text="System Role" GridPane.columnIndex="0" GridPane.rowIndex="5"/>
+                <ChoiceBox fx:id="systemRoleList" GridPane.columnIndex="1" GridPane.rowIndex="5"/>
+            </GridPane>
+            <HBox styleClass="FormButtonGroup">
+                <Button text="Save Changes"
+                        accessibleText="Update details button"
+                        onAction="#handleSubmitSaveChanges"
+                />
+                <Button text="Cancel"
+                        accessibleText="Cancel button"
+                        onAction="#handleCancel"
+                        fx:id="cancel"
+                        visible="false"
+                        managed="false"
+                />
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>
